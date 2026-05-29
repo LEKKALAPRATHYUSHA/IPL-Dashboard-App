@@ -1,0 +1,18 @@
+/* Write your CSS here */
+/* src/components/TeamMatches/index.css */
+.rcb { background-color: #a4261d; }
+.kkr { background-color: #5755a7; }
+.kxp { background-color: #d91c1f; }
+.csk { background-color: #f7db00; }
+.rr { background-color: #da237b; }
+.mi { background-color: #13418b; }
+.sh { background-color: #f26d22; }
+.dc { background-color: #4f5db0; }
+
+.team-matches-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background-size: cover;
+}
